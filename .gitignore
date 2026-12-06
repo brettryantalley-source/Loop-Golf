@@ -2,3 +2,6 @@ build/
 .DS_Store
 node_modules/
 __pycache__/
+
+# Claude Code local settings
+.claude/
